@@ -162,7 +162,7 @@ export const aeratorProducts: AeratorItem[] = [
     name: 'Turbo-2 Compact Aerator',
     desc: 'Twin-paddle surface aerator engineered for nursery ponds, biofloc tanks, and flexible corner circulation.',
     image: assetUrl('/images/aerator-2paddle-real.png'),
-    alt: 'Turbo-2 compact two-paddle wheel aerator with twin blue floats and yellow impellers',
+    alt: 'Suyog Turbo-2 compact aerator with twin blue floats, stainless steel rails, and submersible intake strainer',
     chips: ['1.0 HP 1/3PH', '2 HDPE Floats', '1.6 kg O₂/hr'],
     specs: {
       power: '1.0 HP / 0.75 kW',
@@ -214,22 +214,22 @@ export const aeratorProducts: AeratorItem[] = [
     }
   },
   {
-    id: 'spiral-impeller',
-    series: 'SUBSURFACE SERIES',
-    name: 'Surge Floating Impeller Aerator',
-    desc: 'Subsurface upwelling pump aerator that lifts bottom anaerobic water, breaks thermal layers, and oxygenates the pond floor.',
-    image: assetUrl('/images/aerator-impeller-real.png'),
-    alt: 'Floating impeller aerator with circular blue HDPE ring and stainless steel intake strainer',
-    chips: ['2.0 HP 3PH', 'SS Strainer', '98.4% Bottom O₂'],
+    id: 'submersible-pump',
+    series: 'SUBMERSIBLE SERIES',
+    name: 'Submersible Pump',
+    desc: 'Heavy-duty stainless steel and cast-iron submersible pump delivering up to 60 m³/h flow and 12 m head for pond dewatering and water exchange.',
+    image: assetUrl('/images/submersible-pump-real.png'),
+    alt: 'Suyog Aqua stainless steel and cast-iron 2.2 kW submersible pump',
+    chips: ['2.2 kW / 440V', 'Max 60 m³/h', 'Max Head 12 m'],
     specs: {
-      power: '2.0 HP / 1.5 kW',
-      configuration: 'Subsurface Upwelling Impeller',
-      floats: 'Circular HDPE Float Ring',
-      supply: '3-Phase / 415V / 50Hz',
-      coverage: 'Up to 1.5 Hectares',
-      otr: '98.4% Bottom Zone Velocity',
-      frame: 'SS Perforated Strainer & Sealed Motor',
-      warranty: '36 Months'
+      power: '2.2 kW (3.0 HP)',
+      configuration: 'Submersible Dewatering & Transfer Pump',
+      floats: 'SS-304 Motor Body & Cast-Iron Strainer Base',
+      supply: '3-Phase / 440V / 50Hz',
+      coverage: 'Std. Head 8 m · Max Head 12 m',
+      otr: 'Std. Flow 36 m³/h · Max Flow 60 m³/h',
+      frame: 'SS-304 Casing & Heavy Cast-Iron Volute',
+      warranty: '24 Months'
     }
   },
   {

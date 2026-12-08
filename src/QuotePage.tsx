@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Check, MessageCircle, ArrowUpRight, Languages } from 'lucide-react';
+import { Check, MessageCircle, ArrowUpRight, Languages, Instagram, MapPin } from 'lucide-react';
 import { aeratorProducts, probioticProducts, spareEquipmentProducts } from './catalogData';
 import { siteText, useSiteLang } from './i18n';
 
-const WHATSAPP_NUMBER = '919885717986';
+const WHATSAPP_NUMBER = '919866489866';
+const INSTAGRAM_URL = 'https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk';
+const MAPS_URL = 'https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb';
 
 type FormLang = 'en' | 'te';
 
@@ -15,7 +17,7 @@ const formCopy = {
     nameLabel: 'Your name',
     namePh: 'Full name',
     phoneLabel: 'Phone number',
-    phonePh: '+91 98857 17986',
+    phonePh: '+91 98664 89866',
     emailLabel: 'Email address (optional)',
     emailPh: 'you@company.com',
     interestLabel: "I'm interested in",
@@ -27,7 +29,7 @@ const formCopy = {
     reqLabel: 'A little about your requirements',
     reqPh: 'Pond depth, available power, species or equipment needs…',
     submit: 'Send via WhatsApp',
-    sentNote: 'Opening WhatsApp (+91 98857 17986) with your formatted enquiry…',
+    sentNote: 'Opening WhatsApp (+91 98664 89866) with your formatted enquiry…',
     fallbackLink: 'Open WhatsApp manually if it did not open'
   },
   te: {
@@ -36,7 +38,7 @@ const formCopy = {
     nameLabel: 'మీ పేరు',
     namePh: 'మీ పూర్తి పేరు',
     phoneLabel: 'ఫోన్ నంబర్',
-    phonePh: '+91 98857 17986',
+    phonePh: '+91 98664 89866',
     emailLabel: 'ఈమెయిల్ (ఐచ్ఛికం)',
     emailPh: 'you@company.com',
     interestLabel: 'మీకు ఆసక్తి ఉన్నవి',
@@ -48,7 +50,7 @@ const formCopy = {
     reqLabel: 'మీ అవసరాల గురించి వివరాలు',
     reqPh: 'చెరువు లోతు, విద్యుత్ (3-ఫేజ్ / 1-ఫేజ్), రొయ్యలు/చేపలు లేదా పరికరాల వివరాలు…',
     submit: 'వాట్సాప్‌లో పంపండి',
-    sentNote: 'మీ వివరాలతో వాట్సాప్ (+91 98857 17986) ఓపెన్ అవుతోంది…',
+    sentNote: 'మీ వివరాలతో వాట్సాప్ (+91 98664 89866) ఓపెన్ అవుతోంది…',
     fallbackLink: 'వాట్సాప్ ఓపెన్ కాకపోతే ఇక్కడ క్లిక్ చేయండి'
   }
 } as const;
@@ -136,6 +138,38 @@ export function QuotePage() {
             ))}
           </div>
           <div className="notice">{page.notice}</div>
+          <div className="quote-social-links">
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="quote-social-pill"
+            >
+              <MessageCircle size={16} />
+              <span>WhatsApp · +91 98664 89866</span>
+              <ArrowUpRight size={14} />
+            </a>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="quote-social-pill"
+            >
+              <Instagram size={16} />
+              <span>Instagram · @suyogaqua.taiwan</span>
+              <ArrowUpRight size={14} />
+            </a>
+            <a
+              href={MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="quote-social-pill"
+            >
+              <MapPin size={16} />
+              <span>{siteLang === 'te' ? 'గూగుల్ మ్యాప్స్ లొకేషన్' : 'Google Maps Location'}</span>
+              <ArrowUpRight size={14} />
+            </a>
+          </div>
         </div>
 
         <form data-scroll="fade-left" className="quote-form" lang={formLang} onSubmit={handleSubmit}>

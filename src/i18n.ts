@@ -52,7 +52,7 @@ export const siteText = {
       pause: 'Pause',
       play: 'Play',
       productsWord: 'products',
-      carouselNames: ['Pro-4 Paddle Wheel Aerator', 'Turbo-2 Compact Aerator', 'Surge Floating Impeller']
+      carouselNames: ['Pro-4 Paddle Wheel Aerator', 'Turbo-2 Compact Aerator', 'Submersible Pump']
     },
     principles: {
       p1: 'Equipment for aquaculture',
@@ -94,25 +94,25 @@ export const siteText = {
         power: 'Power',
         warranty: 'Warranty'
       },
-      units: ['4-Paddle', '2-Paddle', 'Impeller', '6-Paddle', '8-Paddle'],
+      units: ['4-Paddle', '2-Paddle', 'Submersible', '6-Paddle', '8-Paddle'],
       headlines: [
         ['Every ripple.', 'New possibility.'],
         ['Small footprint.', 'Room to grow.'],
-        ['Go deeper.', 'Keep things moving.'],
+        ['High flow.', 'Built to submerge.'],
         ['Built wider.', 'Stronger flow.'],
         ['Maximum reach.', 'Calm control.']
       ],
       captions: [
         'Four-paddle surface aeration with a sealed protective drive cover, thoughtfully configured around your pond.',
         'Compact twin-paddle aeration for nursery ponds, smaller spaces and flexible circulation layouts.',
-        'Floating impeller circulation that lifts deep bottom water, reduces stratification and refreshes the pond floor.',
+        'Heavy-duty 2.2 kW stainless steel and cast-iron submersible pump delivering up to 60 m³/h flow and 12 m head for pond water exchange.',
         'Six high-efficiency perforated paddles on a central gearbox shaft for demanding high-stocking ponds.',
         'Eight-paddle long-span surface aerator built across five floats to sustain oxygen across large ponds.'
       ],
       taglines: [
         'Oxygen, delivered.',
         'Power in every pulse.',
-        'Deep water renewed.',
+        'High-flow pond transfer.',
         'Built wider. Stronger flow.',
         'Maximum reach. Calm control.'
       ]
@@ -135,7 +135,7 @@ export const siteText = {
       eyebrow: 'AERATION SYSTEMS',
       h1a: 'Aerators built for',
       h1b: 'every pond.',
-      lead: 'Explore our complete range of paddle wheel, compact, impeller, and diffused aeration systems with key specifications below.',
+      lead: 'Explore our complete range of paddle wheel, compact, submersible pump, and diffused aeration systems with key specifications below.',
       specsEyebrow: 'TECHNICAL SPECIFICATIONS',
       specsTitle: 'Specifications at a glance.',
       specsLead: 'Compare motor ratings, float configurations, power supply, and pond coverage across every aerator model.',
@@ -209,10 +209,10 @@ export const siteText = {
       steps: [
         ['01', "Tell us what you're looking for"],
         ['02', 'Fill in your phone & pond details'],
-        ['03', 'Send directly on WhatsApp (+91 98857 17986)']
+        ['03', 'Send directly on WhatsApp (+91 98664 89866)']
       ],
       notice:
-        'Submitting this form opens WhatsApp directly with your enquiry formatted cleanly for our team at +91 98857 17986.'
+        'Submitting this form opens WhatsApp directly with your enquiry formatted cleanly for our team at +91 98664 89866.'
     },
     cta: {
       eyebrow: "LET'S TALK ABOUT YOUR POND",
@@ -229,6 +229,7 @@ export const siteText = {
       requestQuote: 'Request a quote',
       approachQuality: 'Our approach to quality',
       contactInfo: 'Contact information',
+      whatsappLink: 'WhatsApp (+91 98664 89866)',
       previewTitle: 'A THOUGHTFUL PREVIEW',
       previewBody1: 'Created around the Siri vision.',
       previewBody2: 'Verified product and company details',
@@ -274,7 +275,7 @@ export const siteText = {
       pause: 'ఆపండి',
       play: 'ప్లే చేయండి',
       productsWord: 'పరికరాలు',
-      carouselNames: ['ప్రో-4 ప్యాడిల్ వీల్ ఏరేటర్', 'టర్బో-2 కాంపాక్ట్ ఏరేటర్', 'సర్జ్ ఫ్లోటింగ్ ఇంపెల్లర్']
+      carouselNames: ['ప్రో-4 ప్యాడిల్ వీల్ ఏరేటర్', 'టర్బో-2 కాంపాక్ట్ ఏరేటర్', 'సబ్‌మెర్సిబుల్ పంపు']
     },
     principles: {
       p1: 'ఆక్వాకల్చర్ కోసం నాణ్యమైన పరికరాలు',
@@ -316,25 +317,25 @@ export const siteText = {
         power: 'మోటార్ శక్తి',
         warranty: 'వారంటీ'
       },
-      units: ['4-ప్యాడిల్', '2-ప్యాడిల్', 'ఇంపెల్లర్', '6-ప్యాడిల్', '8-ప్యాడిల్'],
+      units: ['4-ప్యాడిల్', '2-ప్యాడిల్', 'సబ్‌మెర్సిబుల్', '6-ప్యాడిల్', '8-ప్యాడిల్'],
       headlines: [
         ['ప్రతి అల.', 'కొత్త శక్తి.'],
         ['చిన్న పరిమాణం.', 'మెరుగైన వృద్ధి.'],
-        ['లోతైన నీరు.', 'నిరంతర ప్రవాహం.'],
+        ['లోతైన నీరు.', 'అధిక ప్రవాహం.'],
         ['విస్తృత పరిధి.', 'బలమైన ప్రవాహం.'],
         ['గరిష్ట సామర్థ్యం.', 'నిశ్శబ్ద పనితీరు.']
       ],
       captions: [
         'సీల్డ్ డ్రైవ్ కవర్‌తో కూడిన 4-ప్యాడిల్ సర్ఫేస్ ఏరేటర్ — మీ చెరువు ఆక్సిజన్ సమతుల్యత కోసం.',
         'నర్సరీ చెరువులు మరియు చిన్న ట్యాంకుల కోసం కాంపాక్ట్ 2-ప్యాడిల్ ఏరేటర్.',
-        'చెరువు అడుగు భాగం నుండి నీటిని పైకి తెచ్చి ఆక్సిజన్ పెంచే ఫ్లోటింగ్ ఇంపెల్లర్ ఏరేటర్.',
+        'చెరువు నీరు మార్పిడి మరియు డీవాటరింగ్ కోసం గరిష్టంగా 60 m³/h ప్రవాహం మరియు 12 మీ హెడ్ ఇచ్చే 2.2 kW సబ్‌మెర్సిబుల్ పంపు.',
         'అధిక సాంద్రత గల చెరువుల కోసం మధ్య గేర్‌బాక్స్‌తో 6-ప్యాడిల్ హెవీ డ్యూటీ ఏరేటర్.',
         'పెద్ద చెరువుల్లో పూర్తి స్థాయి ప్రవాహం కోసం 5 ఫ్లోట్లపై 8-ప్యాడిల్ కమర్షియల్ ఏరేటర్.'
       ],
       taglines: [
         'సంపూర్ణ ఆక్సిజన్.',
         'ప్రతి క్షణం శక్తి.',
-        'లోతైన నీటి శుద్ధి.',
+        'అధిక సామర్థ్య ప్రవాహం.',
         'బలమైన నీటి ప్రవాహం.',
         'గరిష్ట విస్తరణ & నియంత్రణ.'
       ]
@@ -357,7 +358,7 @@ export const siteText = {
       eyebrow: 'ఏరేషన్ సిస్టమ్స్',
       h1a: 'ప్రతి చెరువు కోసం',
       h1b: 'నిర్మించిన ఏరేటర్లు.',
-      lead: 'ప్యాడిల్ వీల్, కాంపాక్ట్, ఇంపెల్లర్ మరియు డిఫ్యూజ్డ్ ఏరేషన్ సిస్టమ్స్ మరియు వాటి పూర్తి వివరాలను దిగువన చూడండి.',
+      lead: 'ప్యాడిల్ వీల్, కాంపాక్ట్, సబ్‌మెర్సిబుల్ పంపు మరియు డిఫ్యూజ్డ్ ఏరేషన్ సిస్టమ్స్ మరియు వాటి పూర్తి వివరాలను దిగువన చూడండి.',
       specsEyebrow: 'సాంకేతిక వివరాలు',
       specsTitle: 'ప్రతి ఏరేటర్ వివరాలు.',
       specsLead: 'అన్ని ఏరేటర్ మోడళ్ల మోటార్ శక్తి, ఫ్లోట్లు, విద్యుత్ సరఫరా మరియు కవరేజ్ పోల్చి చూడండి.',
@@ -431,10 +432,10 @@ export const siteText = {
       steps: [
         ['01', 'మీకు కావలసిన ఏరేటర్లు, స్పేర్స్ లేదా ప్రోబయోటిక్స్ ఎంచుకోండి'],
         ['02', 'మీ ఫోన్ నంబర్ మరియు చెరువు వివరాలు నమోదు చేయండి'],
-        ['03', 'నేరుగా వాట్సాప్ (+91 98857 17986) కు పంపండి']
+        ['03', 'నేరుగా వాట్సాప్ (+91 98664 89866) కు పంపండి']
       ],
       notice:
-        'ఈ ఫారమ్ సబ్మిట్ చేసిన వెంటనే మీ వివరాలతో వాట్సాప్ (+91 98857 17986) నేరుగా ఓపెన్ అవుతుంది.'
+        'ఈ ఫారమ్ సబ్మిట్ చేసిన వెంటనే మీ వివరాలతో వాట్సాప్ (+91 98664 89866) నేరుగా ఓపెన్ అవుతుంది.'
     },
     cta: {
       eyebrow: 'మీ చెరువు గురించి మాట్లాడుదాం',
@@ -451,6 +452,7 @@ export const siteText = {
       requestQuote: 'కొటేషన్ పొందండి',
       approachQuality: 'నాణ్యతపై మా దృక్పథం',
       contactInfo: 'సంప్రదింపు వివరాలు',
+      whatsappLink: 'వాట్సాప్ (+91 98664 89866)',
       previewTitle: 'సిరి ఆక్వాటిక్ విజన్',
       previewBody1: 'రైతుల నమ్మకంతో నిర్మించబడింది.',
       previewBody2: 'నాణ్యమైన పరికరాలు & ప్రోబయోటిక్స్',
@@ -506,11 +508,11 @@ export const aeratorTeluguMap: Record<
     desc: 'పెద్ద చెరువుల్లో తక్కువ విద్యుత్ ఖర్చుతో విస్తృత ప్రవాహాన్ని ఇచ్చే 8-ప్యాడిల్ ఏరేటర్.',
     chips: ['3.0–5.0 HP', '5 HDPE ఫ్లోట్లు', '4.1 kg O₂/hr']
   },
-  'spiral-impeller': {
-    series: 'సబ్‌సర్ఫేస్ సిరీస్',
-    name: 'సర్జ్ ఫ్లోటింగ్ ఇంపెల్లర్ ఏరేటర్',
-    desc: 'చెరువు అడుగు నీటిని పైకి తెచ్చి ఆక్సిజన్ పెంచే ఫ్లోటింగ్ ఇంపెల్లర్ పంపు ఏరేటర్.',
-    chips: ['2.0 HP 3PH', 'SS స్ట్రైనర్', '98.4% లోతైన O₂']
+  'submersible-pump': {
+    series: 'సబ్‌మెర్సిబుల్ సిరీస్',
+    name: 'సబ్‌మెర్సిబుల్ పంపు',
+    desc: 'చెరువు నీటి మార్పిడి మరియు డీవాటరింగ్ కోసం 2.2 kW స్టెయిన్‌లెస్ స్టీల్ & కాస్ట్-ఐరన్ సబ్‌మెర్సిబుల్ పంపు.',
+    chips: ['2.2 kW / 440V', 'గరిష్ట ప్రవాహం 60 m³/h', 'గరిష్ట హెడ్ 12 మీ']
   },
   'roots-blower': {
     series: 'డిఫ్యూజ్డ్ సిరీస్',

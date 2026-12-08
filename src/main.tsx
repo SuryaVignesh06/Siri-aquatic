@@ -16,7 +16,9 @@ import {
   Minus,
   MoveUpRight,
   Play,
-  Pause
+  Pause,
+  Instagram,
+  MapPin
 } from 'lucide-react';
 import './style.css';
 import './brand-motion.css';
@@ -339,7 +341,7 @@ function HeroSection({
   const equipment = [
     { src: assetUrl('/images/aerator-4paddle-real.png'), name: t.carouselNames[0], to: '/products/paddle-wheel' },
     { src: assetUrl('/images/aerator-2paddle-real.png'), name: t.carouselNames[1], to: '/products/compact-aerator' },
-    { src: assetUrl('/images/aerator-impeller-real.png'), name: t.carouselNames[2], to: '/products/spiral-impeller' }
+    { src: assetUrl('/images/submersible-pump-real.png'), name: t.carouselNames[2], to: '/products/submersible-pump' }
   ];
 
   return (
@@ -411,6 +413,28 @@ function HeroSection({
           <p>
             {t.taglineLead} <span>{t.taglineSub}</span>
           </p>
+          <div className="hero-social-icons" aria-label="Instagram and Google Maps">
+            <a
+              href="https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-social-icon"
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <Instagram size={16} strokeWidth={1.9} />
+            </a>
+            <a
+              href="https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-social-icon"
+              aria-label="Google Maps"
+              title="Google Maps"
+            >
+              <MapPin size={16} strokeWidth={1.9} />
+            </a>
+          </div>
           <button
             type="button"
             className="hero-rail-control"
@@ -1188,6 +1212,31 @@ function App() {
               <Link to="/request-a-quote">{t.footer.requestQuote}</Link>
               <Link to="/quality">{t.footer.approachQuality}</Link>
               <Link to="/contact">{t.footer.contactInfo}</Link>
+              <a href="https://wa.me/919866489866" target="_blank" rel="noopener noreferrer">
+                {t.footer.whatsappLink}
+              </a>
+              <div className="footer-social-icons" aria-label="Instagram and Google Maps">
+                <a
+                  href="https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-social-icon"
+                  aria-label="Instagram"
+                  title="Instagram"
+                >
+                  <Instagram size={17} strokeWidth={1.9} />
+                </a>
+                <a
+                  href="https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-social-icon"
+                  aria-label="Google Maps"
+                  title="Google Maps"
+                >
+                  <MapPin size={17} strokeWidth={1.9} />
+                </a>
+              </div>
             </div>
             <div className="footer-note" data-scroll="fade-up" style={{ '--scroll-delay': '200ms' } as React.CSSProperties}>
               <span>{t.footer.previewTitle}</span>

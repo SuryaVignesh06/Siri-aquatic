@@ -1,7 +1,7 @@
 import { assetUrl } from './assets';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Gauge, Weight, Cable, ShieldCheck, Play, Pause } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Gauge, Weight, Cable, ShieldCheck, Play, Pause, Waves } from 'lucide-react';
 import './glass-gallery.css';
 import { siteText, useSiteLang } from './i18n';
 
@@ -61,7 +61,7 @@ const showcaseProducts: ShowcaseProduct[] = [
     id: 'compact-aerator',
     name: 'Turbo-2 Compact Aerator',
     image: assetUrl('/images/aerator-2paddle-real.png'),
-    alt: '2-paddle compact wheel aerator with twin floats and yellow impellers',
+    alt: 'Suyog Turbo-2 compact aerator with twin blue floats, stainless steel rails, and submersible intake strainer',
     featureChip: 'HIGH-TORQUE MOTOR',
     featureDesc: 'IP55 moisture-sealed motor winding with integrated thermal overload protection',
     specs: {
@@ -83,28 +83,28 @@ const showcaseProducts: ShowcaseProduct[] = [
     }
   },
   {
-    id: 'spiral-impeller',
-    name: 'Surge Impeller Aerator',
-    image: assetUrl('/images/aerator-impeller-real.png'),
-    alt: 'Floating impeller aerator with circular blue float ring and stainless steel intake strainer',
-    featureChip: 'SS INTAKE STRAINER',
-    featureDesc: 'Circular HDPE float ring paired with perforated stainless intake screen and corrosion-proof drive',
+    id: 'submersible-pump',
+    name: 'Submersible Pump',
+    image: assetUrl('/images/submersible-pump-real.png'),
+    alt: 'Suyog Aqua stainless steel and cast-iron 2.2 kW submersible pump',
+    featureChip: 'HIGH-FLOW 60 m³/h',
+    featureDesc: 'Stainless steel motor body with heavy-duty cast-iron volute, top lifting handle, and slotted intake base strainer',
     specs: {
-      type: 'Subsurface Impeller',
-      coverage: 'Up to 1.5 Hectares',
-      powerSupply: '3-Phase / 415V',
-      operatingMode: 'Continuous Upwelling'
+      type: 'Submersible Pump',
+      coverage: '8 m Std. / 12 m Max Head',
+      powerSupply: '3-Phase / 440V',
+      operatingMode: 'Continuous Submerged Duty'
     },
     mainInfo: {
-      power: '2.0 HP / 1.5 kW',
-      weight: '44 kg',
-      supply: '3-Phase 415V',
-      warranty: '36 Months'
+      power: '2.2 kW / 3.0 HP',
+      weight: '36 m³/h',
+      supply: '3-Phase 440V',
+      warranty: '24 Months'
     },
     bigStat: {
-      value: '98.4%',
-      label: 'Pond Bottom Oxygenation Coverage',
-      standard: 'Zero dead zone velocity verification'
+      value: '60 m³/h',
+      label: 'Maximum Discharge Flow Rate',
+      standard: 'Std. flow 36 m³/h at 8 m head · Max head 12 m'
     }
   },
   {
@@ -212,7 +212,11 @@ export function ProductShowcase() {
   }, [paused, interacting, isVisible, reduced, count]);
 
   const info = [
-    { Icon: Weight, label: t.specLabels.weight, value: product.mainInfo.weight },
+    {
+      Icon: product.id === 'submersible-pump' ? Waves : Weight,
+      label: product.id === 'submersible-pump' ? (lang === 'te' ? 'సాధారణ ప్రవాహం' : 'Std. flow') : t.specLabels.weight,
+      value: product.mainInfo.weight
+    },
     { Icon: Gauge, label: t.specLabels.power, value: product.mainInfo.power },
     { Icon: Cable, label: t.specLabels.powerSupply, value: product.mainInfo.supply },
     { Icon: ShieldCheck, label: t.specLabels.warranty, value: product.mainInfo.warranty }

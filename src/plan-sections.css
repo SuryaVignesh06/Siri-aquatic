@@ -438,6 +438,135 @@
   font-weight: 600;
 }
 
+.hero-social-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff36;
+  background: #ffffff0d;
+  color: #edf9fa;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-social-icon:hover {
+  transform: translateY(-2px);
+  background: #ffffff22;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.footer-social-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e9f6f8;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-social-icon:hover {
+  transform: translateY(-2px);
+  background: rgba(1, 184, 200, 0.2);
+  border-color: var(--blue, #01b8c8);
+}
+
+@media (max-width: 640px) {
+  .poster-hero-bottom {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+}
+
+.floating-social-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.floating-social-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+
+.floating-social-btn:hover {
+  transform: scale(1.08) translateY(-2px);
+}
+
+.floating-ig-btn {
+  background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  box-shadow: 0 8px 22px rgba(220, 39, 67, 0.35);
+}
+
+.floating-ig-btn:hover {
+  box-shadow: 0 12px 26px rgba(220, 39, 67, 0.5);
+}
+
+.floating-maps-btn {
+  background: #0c6e7d;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 22px rgba(12, 110, 125, 0.38);
+}
+
+.floating-maps-btn:hover {
+  background: #0e8294;
+  box-shadow: 0 12px 26px rgba(12, 110, 125, 0.52);
+}
+
+.quote-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.quote-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 99px;
+  border: 1px solid var(--line, #cfe3e8);
+  background: #ffffff;
+  color: var(--ink, #093443);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.quote-social-pill:hover {
+  transform: translateY(-2px);
+  border-color: #00727d;
+  background: #f0f9fa;
+}
+
 .whatsapp-fab-button {
   pointer-events: auto;
   position: relative;
