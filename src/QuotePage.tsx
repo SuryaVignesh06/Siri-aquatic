@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Check, MessageCircle, ArrowUpRight, Languages, Instagram, MapPin } from 'lucide-react';
+import { Check, MessageCircle, ArrowUpRight, Languages, Facebook, Instagram, MapPin } from 'lucide-react';
 import { aeratorProducts, probioticProducts, spareEquipmentProducts } from './catalogData';
 import { siteText, useSiteLang } from './i18n';
 
 const WHATSAPP_NUMBER = '919866489866';
+const FACEBOOK_URL = 'https://www.facebook.com/share/1FdX6jA2fz/';
 const INSTAGRAM_URL = 'https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk';
 const MAPS_URL = 'https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb';
 
@@ -147,6 +148,16 @@ export function QuotePage() {
             >
               <MessageCircle size={16} />
               <span>WhatsApp · +91 98664 89866</span>
+              <ArrowUpRight size={14} />
+            </a>
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="quote-social-pill"
+            >
+              <Facebook size={16} />
+              <span>{siteLang === 'te' ? 'ఫేస్‌బుక్' : 'Facebook'}</span>
               <ArrowUpRight size={14} />
             </a>
             <a

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Instagram, MapPin, MessageCircle, X } from 'lucide-react';
+import { Facebook, Instagram, MapPin, MessageCircle, X } from 'lucide-react';
 
+const FACEBOOK_URL = 'https://www.facebook.com/share/1FdX6jA2fz/';
 const INSTAGRAM_URL = 'https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk';
 const MAPS_URL = 'https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb';
 
@@ -44,6 +45,17 @@ export function FloatingWhatsApp() {
           aria-label="Open location on Google Maps"
         >
           <MapPin size={20} strokeWidth={2} />
+        </a>
+
+        <a
+          href={FACEBOOK_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="floating-social-btn floating-fb-btn"
+          title="Follow us on Facebook"
+          aria-label="Follow us on Facebook"
+        >
+          <Facebook size={20} strokeWidth={2} />
         </a>
 
         <a

@@ -528,6 +528,17 @@
   box-shadow: 0 12px 26px rgba(220, 39, 67, 0.5);
 }
 
+.floating-fb-btn {
+  background: #1877f2;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 22px rgba(24, 119, 242, 0.36);
+}
+
+.floating-fb-btn:hover {
+  background: #166fe5;
+  box-shadow: 0 12px 26px rgba(24, 119, 242, 0.52);
+}
+
 .floating-maps-btn {
   background: #0c6e7d;
   border: 1px solid rgba(255, 255, 255, 0.25);

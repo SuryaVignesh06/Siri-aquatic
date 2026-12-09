@@ -17,6 +17,7 @@ import {
   MoveUpRight,
   Play,
   Pause,
+  Facebook,
   Instagram,
   MapPin
 } from 'lucide-react';
@@ -413,7 +414,7 @@ function HeroSection({
           <p>
             {t.taglineLead} <span>{t.taglineSub}</span>
           </p>
-          <div className="hero-social-icons" aria-label="Instagram and Google Maps">
+          <div className="hero-social-icons" aria-label="Instagram, Facebook and Google Maps">
             <a
               href="https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk"
               target="_blank"
@@ -423,6 +424,16 @@ function HeroSection({
               title="Instagram"
             >
               <Instagram size={16} strokeWidth={1.9} />
+            </a>
+            <a
+              href="https://www.facebook.com/share/1FdX6jA2fz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-social-icon"
+              aria-label="Facebook"
+              title="Facebook"
+            >
+              <Facebook size={16} strokeWidth={1.9} />
             </a>
             <a
               href="https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb"
@@ -1215,7 +1226,7 @@ function App() {
               <a href="https://wa.me/919866489866" target="_blank" rel="noopener noreferrer">
                 {t.footer.whatsappLink}
               </a>
-              <div className="footer-social-icons" aria-label="Instagram and Google Maps">
+              <div className="footer-social-icons" aria-label="Instagram, Facebook and Google Maps">
                 <a
                   href="https://www.instagram.com/suyogaqua.taiwan?cnvx=MjVycWhsbG8ydWZk"
                   target="_blank"
@@ -1225,6 +1236,16 @@ function App() {
                   title="Instagram"
                 >
                   <Instagram size={17} strokeWidth={1.9} />
+                </a>
+                <a
+                  href="https://www.facebook.com/share/1FdX6jA2fz/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-social-icon"
+                  aria-label="Facebook"
+                  title="Facebook"
+                >
+                  <Facebook size={17} strokeWidth={1.9} />
                 </a>
                 <a
                   href="https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb"
