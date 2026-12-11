@@ -1,3 +1,5 @@
+import { ProductImage } from './ProductImage';
+import { probioticDescriptionsTe } from './probioticDescriptionsTe';
 import React, { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
@@ -68,7 +70,7 @@ export function ProbioticsPage() {
 
         {/* Product catalogue Side-by-Side Glassmorphism Cards */}
         <div className="probiotics-grid">
-          {probioticProducts.map((item, idx) => {
+          {probioticProducts.map((item) => {
             const te = lang === 'te' ? probioticTeluguMap[item.id] : undefined;
             const series = te ? te.series : item.series;
             const subtitle = te ? te.subtitle : item.subtitle;
@@ -79,7 +81,7 @@ export function ProbioticsPage() {
               <article key={item.id} id={item.id} className="probiotic-glass-card">
                 <div className="probiotic-card-top">
                   <div className="probiotic-thumb">
-                    <img src={item.image} alt={`${item.name} — ${subtitle}`} loading={idx < 3 ? 'eager' : 'lazy'} />
+                    <ProductImage src={item.image} alt={`${item.name} — ${subtitle}`} loading="eager" sizes="86px" />
                   </div>
                   <div className="probiotic-head-text">
                     <span className="probiotic-series-tag">
@@ -97,7 +99,7 @@ export function ProbioticsPage() {
                   </Link>
                 </div>
 
-                <p className="probiotic-card-description">{item.description}</p>
+                <p className="probiotic-card-description" lang={lang}>{lang === 'te' ? probioticDescriptionsTe[item.id] : item.description}</p>
                 <div className="probiotic-highlights-row">
                   {item.highlights.map((hl, hIdx) => {
                     const l1 = te ? te.highlights[hIdx * 2] : hl.line1;
@@ -139,3 +141,4 @@ export function ProbioticsPage() {
 }
 
 export default ProbioticsPage;
+

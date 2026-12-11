@@ -1,3 +1,5 @@
+import { ProductImage } from './ProductImage';
+import { probioticDescriptionsTe } from './probioticDescriptionsTe';
 import { assetUrl } from './assets';
 import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
@@ -656,11 +658,11 @@ function App() {
       {items.map((item, i) => (
         <Link className="product-card" to={item.to} key={item.id}>
           <div className={`product-art tone-${i % 3}`}>
-            <img
+            <ProductImage
               className={`card-photo ${item.isProbiotic ? 'probiotic-card-photo' : 'product-cutout-photo'} loaded`}
               src={item.image}
               alt={item.alt}
-              loading="lazy"
+              loading="eager"
               decoding="async"
               width={1000}
               height={750}
@@ -1014,7 +1016,7 @@ function App() {
               <Breadcrumb name={activeProduct.name} />
               <div className="detail-grid">
                 <div className="detail-art" data-scroll="fade-right">
-                  <img
+                  <ProductImage
                     className={`card-photo ${activeProduct.isCutout ? 'product-cutout-photo' : ''} loaded`}
                     src={activeProduct.image}
                     alt={activeProduct.alt}
@@ -1024,7 +1026,7 @@ function App() {
                 <div data-scroll="fade-left">
                   <span className="eyebrow">{activeProduct.category}</span>
                   <h1>{activeProduct.name}</h1>
-                  <p className="lead">{activeProduct.desc}</p>
+                  <p className="lead">{lang === 'te' && probioticDescriptionsTe[activeProduct.id] ? probioticDescriptionsTe[activeProduct.id] : activeProduct.desc}</p>
                   <p>{t.detailPage.intro}</p>
                   <Button to={`/request-a-quote?product=${activeProduct.id}`}>{t.detailPage.prepare}</Button>
                 </div>
