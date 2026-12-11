@@ -2,14 +2,11 @@ import React, { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
   ArrowUpRight,
-  Sparkles,
   FlaskConical,
   Leaf,
   ShieldCheck,
-  TrendingUp,
-  Layers,
-  Zap,
   Droplets,
+  Microscope, Fish, Activity, Sprout, Waves,
   HeartPulse
 } from 'lucide-react';
 import { probioticProducts, ProbioticIconKey } from './catalogData';
@@ -19,16 +16,19 @@ import './probiotics-page.css';
 function HighlightIcon({ icon }: { icon: ProbioticIconKey }) {
   const props = { size: 22, strokeWidth: 1.65, 'aria-hidden': true as const };
   switch (icon) {
+    case 'microbes': return <Microscope {...props} />;
+    case 'fish': return <Fish {...props} />;
+    case 'activity': return <Activity {...props} />;
     case 'shield':
       return <ShieldCheck {...props} />;
     case 'sparkles':
-      return <Sparkles {...props} />;
+      return <Microscope {...props} />;
     case 'trending':
-      return <TrendingUp {...props} />;
+      return <Sprout {...props} />;
     case 'layers':
-      return <Layers {...props} />;
+      return <Waves {...props} />;
     case 'zap':
-      return <Zap {...props} />;
+      return <Activity {...props} />;
     case 'droplets':
       return <Droplets {...props} />;
     case 'heart':
@@ -66,7 +66,7 @@ export function ProbioticsPage() {
           <p className="lead">{t.lead}</p>
         </div>
 
-        {/* Ordered P1 -> P9 Side-by-Side Glassmorphism Cards */}
+        {/* Product catalogue Side-by-Side Glassmorphism Cards */}
         <div className="probiotics-grid">
           {probioticProducts.map((item, idx) => {
             const te = lang === 'te' ? probioticTeluguMap[item.id] : undefined;
@@ -97,6 +97,7 @@ export function ProbioticsPage() {
                   </Link>
                 </div>
 
+                <p className="probiotic-card-description">{item.description}</p>
                 <div className="probiotic-highlights-row">
                   {item.highlights.map((hl, hIdx) => {
                     const l1 = te ? te.highlights[hIdx * 2] : hl.line1;

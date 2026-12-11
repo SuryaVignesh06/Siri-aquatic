@@ -75,7 +75,7 @@ export const siteText = {
       sub2Link: 'Explore spares',
       sub3Eyebrow: '03 · BIOLOGICAL POND CARE',
       sub3Title: 'Probiotics & pond care',
-      sub3Link: 'Explore all 9 probiotics'
+      sub3Link: 'Explore all 11 pond-care products'
     },
     showcase: {
       eyebrowPrefix: 'IN OUR ELEMENT',
@@ -175,7 +175,7 @@ export const siteText = {
       eyebrow: 'DB BIO-ORGANICS · ANTIBIOTIC-FREE AQUACULTURE',
       h1a: 'Biological pond care',
       h1b: '& shrimp probiotics.',
-      lead: 'Enzyme-rich probiotics, gut-health liquids, and ionic minerals from our brochure — protecting shrimp immunity, reducing ammonia & sludge, and keeping pond water naturally balanced.',
+      lead: 'Explore probiotics, microbial pond-care formulations, minerals and feed supplements for pond preparation, water and soil management, and shrimp-health support. Compare each product’s purpose and follow its current label for application.',
       dosage: 'DOSAGE',
       ingredients: 'INGREDIENTS'
     },
@@ -298,7 +298,7 @@ export const siteText = {
       sub2Link: 'స్పేర్స్ అన్నీ చూడండి',
       sub3Eyebrow: '03 · జీవసంబంధ చెరువు సంరక్షణ',
       sub3Title: 'ప్రోబయోటిక్స్ & చెరువు సంరక్షణ',
-      sub3Link: '9 ప్రోబయోటిక్స్ అన్నీ చూడండి'
+      sub3Link: '11 చెరువు సంరక్షణ ఉత్పత్తులను చూడండి'
     },
     showcase: {
       eyebrowPrefix: 'మా ప్రత్యేకత',
@@ -538,12 +538,7 @@ export const spareTeluguMap: Record<
     desc: 'చెరువు నింపడానికి, నీరు మార్చడానికి మరియు పట్టుబడికి అధిక ప్రవాహ పంపులు.',
     chips: ['అధిక ప్రవాహం', 'హెవీ డ్యూటీ', 'తుప్పు పట్టదు']
   },
-  'water-cooled-motor': {
-    tag: 'మోటార్ & గేర్‌బాక్స్',
-    name: 'వాటర్ కూల్డ్ మోటార్',
-    desc: 'డైరెక్ట్ గేర్‌బాక్స్ అసెంబ్లీతో కూడిన స్టెయిన్‌లెస్ జాకెట్ వాటర్-కూల్డ్ మోటార్.',
-    chips: ['SS-304 జాకెట్', 'డైరెక్ట్ డ్రైవ్', 'IP55 సీల్డ్']
-  },
+  'submersible-pump': {tag:'సబ్‌మెర్సిబుల్ పంపు',name:'సబ్‌మెర్సిబుల్ పంపు',desc:'చెరువులో నీటి మార్పిడి మరియు నీరు తొలగించడం కోసం పంపు.',chips:['సబ్‌మెర్సిబుల్','నీటి మార్పిడి','నీటి తొలగింపు']},
   'diesel-engine-set': {
     tag: 'ఆఫ్-గ్రిడ్ డ్రైవ్',
     name: 'డీజిల్ ఇంజిన్ సెట్',
@@ -619,20 +614,8 @@ export const probioticTeluguMap: Record<
     shortIngredients: 'సిలికా 55–60%, MgO 22–24%, అల్యూమినా, కాల్షియం, ఐరన్ & మరిన్ని',
     chips: ['60+ ఖనిజాలు', 'ఆల్గే & ప్లాంక్టన్', '20–45 కిలోలు/హెక్టారు']
   },
-  'rego-sludge-treat': {
-    series: 'బురద & అమ్మోనియా నియంత్రణ',
-    subtitle: 'అమ్మోనియా నైట్రోజన్ తగ్గింపు & బయో-రిమిడియేషన్ లిక్విడ్',
-    highlights: ['అడుగు బురద', 'నిర్మూలన', 'అమ్మోనియా', 'తగ్గింపు', 'నీటిలో DO', 'పెంపు'],
-    shortDosage: 'ఎకరాకు 1 లీటరు 100 లీటర్ల నీటితో లేదా 20 కిలోల ఇసుకతో కలపాలి',
-    shortIngredients: 'అజోటోబాక్టర్, రైజోబియం, మల్టీ-స్ట్రెయిన్ సూక్ష్మజీవులు & ఎంజైమ్‌లు',
-    chips: ['బురద నివారణ', 'అమ్మోనియా కంట్రోల్', '1 లీటరు/ఎకరం']
-  },
-  'rego-san-t9': {
-    series: 'నీటి శుద్ధి & ఆల్గే నివారణ',
-    subtitle: 'కోల్డ్ వాటర్ డిస్‌ఇన్ఫెక్టెంట్ & ఆల్గే ఎలిమినేటర్ (27% H₂O₂)',
-    highlights: ['వ్యాధి కారకాల', 'నాశనం', 'DO స్థాయి', 'పెంపు', 'అవశేషాలు', 'లేని శుభ్రత'],
-    shortDosage: '1 లీటరు 100 లీటర్ల నీటిలో కలిపి చల్లి 60 ని. ఏరేటర్ నడపాలి',
-    shortIngredients: 'ఫుడ్-గ్రేడ్ 27% హైడ్రోజన్ పెరాక్సైడ్, అలోవెరా & ప్లాంట్ ఎక్స్‌ట్రాక్ట్',
-    chips: ['27% H₂O₂', 'జీరో రెసిడ్యూ', 'DO బూస్టర్']
-  }
+  'ebi-cyst-fix': {series:'చెరువు తయారీ & నిర్వహణ',subtitle:'చెరువు సంరక్షణ కోసం బహుళ సూక్ష్మజీవ లిక్విడ్ ప్రోబయోటిక్',highlights:['బహుళ సూక్ష్మజీవ','ప్రోబయోటిక్','చెరువు','తయారీ','చేప & రొయ్య','సంరక్షణ'],shortDosage:'ప్రస్తుత లేబుల్ సూచనల ప్రకారం',shortIngredients:'బాసిల్లస్, సూడోమోనాస్, రోడోకాకస్ & ఈస్ట్',chips:['బహుళ సూక్ష్మజీవాలు','చెరువు తయారీ','చేపలు & రొయ్యలు']},
+  'ebi-immuno-fix': {series:'రొయ్యల ఆరోగ్యం & మేత తోడ్పాటు',subtitle:'రొయ్యల ఆరోగ్య నిర్వహణ కోసం ఫీడ్ సప్లిమెంట్',highlights:['రొయ్యల','ఆరోగ్యం','వైట్ ఫీసెస్','నిర్వహణ','మేత','తోడ్పాటు'],shortDosage:'5 కిలోలు · వినియోగ ప్రాతిపదికను సరఫరాదారుతో నిర్ధారించండి',shortIngredients:'పోషక మేత సప్లిమెంట్ · లేబుల్ చూడండి',chips:['ఫీడ్ సప్లిమెంట్','వైట్ ఫీసెస్ నిర్వహణ','పేర్కొన్న మోతాదు 5 కిలోలు']},
+  'rego-sludge-treat': {series:'బురద & అమ్మోనియా నిర్వహణ',subtitle:'చెరువు అడుగు సంరక్షణ',highlights:['చెరువు అడుగు','సంరక్షణ','అమ్మోనియా','నిర్వహణ','సూక్ష్మజీవ','చర్య'],shortDosage:'ప్రస్తుత లేబుల్ సూచనల ప్రకారం',shortIngredients:'సూక్ష్మజీవ ఫార్ములేషన్',chips:['బురద నిర్వహణ','చెరువు సంరక్షణ','అమ్మోనియా నిర్వహణ']},
+  'rego-san-t9': {series:'చెరువు ఆరోగ్యం & కల్చర్ నిర్వహణ',subtitle:'చెరువు ఆరోగ్య సంరక్షణ · 1 లీటరు',highlights:['చెరువు','ఆరోగ్యం','కల్చర్','సంరక్షణ','పెరుగుదల','తోడ్పాటు'],shortDosage:'ప్రస్తుత బాటిల్ లేబుల్ సూచనల ప్రకారం',shortIngredients:'పూర్తి కూర్పు కోసం లేబుల్ చూడండి',chips:['చెరువు ఆరోగ్యం','కల్చర్ నిర్వహణ','1 లీటరు']}
 };

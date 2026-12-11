@@ -20,7 +20,7 @@ export interface AeratorItem {
   };
 }
 
-export type ProbioticIconKey = 'shield' | 'sparkles' | 'trending' | 'layers' | 'zap' | 'droplets' | 'heart';
+export type ProbioticIconKey = 'shield' | 'sparkles' | 'trending' | 'layers' | 'zap' | 'droplets' | 'heart' | 'microbes' | 'fish' | 'activity';
 
 export interface ProbioticHighlight {
   icon: ProbioticIconKey;
@@ -101,21 +101,11 @@ export const spareEquipmentProducts: SpareEquipmentItem[] = [
     }
   },
   {
-    id: 'water-cooled-motor',
-    tag: 'MOTOR & GEARBOX',
-    name: 'Water Cooled Motor',
-    desc: 'Stainless-jacket water-cooled motor with direct right-angle gearbox assembly.',
-    image: assetUrl('/images/spare-motor.png'),
-    alt: 'Stainless-jacket water-cooled aerator motor with cast-iron gearbox assembly',
-    chips: ['SS-304 Jacket', 'Direct Drive', 'IP55 Sealed'],
-    specs: {
-      category: 'Aerator Motor & Gearbox Assembly',
-      capacity: '1.0 HP / 2.0 HP / 3.0 HP Options',
-      build: 'SS-304 Cooling Jacket & Cast Gearbox',
-      compatibility: '2, 4, 6 & 8-Paddle Wheel Aerators',
-      power: '3-Phase 415V / 50Hz',
-      warranty: '24 Months'
-    }
+ id: 'submersible-pump', tag: 'SUBMERSIBLE PUMP', name: 'Submersible Pump',
+ desc: 'Submersible pump for pond dewatering, water exchange and transfer. Also available in our aeration range.',
+ image: assetUrl('/images/submersible-pump-real.png'), alt: 'Stainless steel and cast-iron submersible pond pump',
+ chips: ['Submersible', 'Water Exchange', 'Pond Dewatering'],
+ specs: {category:'Submersible Dewatering & Transfer Pump',capacity:'Std. Flow 36 m³/h · Max Flow 60 m³/h',build:'SS-304 Motor Body & Cast-Iron Strainer Base',compatibility:'Pond Dewatering & Water Exchange',power:'2.2 kW · 3-Phase / 440V / 50Hz',warranty:'24 Months'}
   },
   {
     id: 'diesel-engine-set',
@@ -451,59 +441,168 @@ export const probioticProducts: ProbioticItem[] = [
     packageSize: '1 kg, 5 kg, 25 kg',
     chips: ['60+ Minerals', 'Algal & Plankton', '20–45 kg/ha']
   },
-  {
-    code: 'P8',
-    id: 'rego-sludge-treat',
-    series: 'SLUDGE & AMMONIA REDUCER',
-    name: 'REGO SLUDGE TREAT',
-    subtitle: 'Ammonia Nitrogen Reducer & Bioremediation Liquid',
-    image: assetUrl('/images/probiotics/p8.png'),
-    description:
-      'Blend of beneficial microbes and active enzymes that degrade organic pollutants, lowering COD, BOD, ammoniacal nitrogen, and pond bottom sludge while enhancing Dissolved Oxygen (DO) and eliminating pathogen habitats.',
-    benefits: [
-      'Eliminates bottom sludge & pathogen habitats',
-      'Lowers toxic ammonia & nitrogen levels during culture',
-      'Reduces COD, BOD & raises Dissolved Oxygen (DO)',
-      'Cuts post-harvest clean-up time and effort'
-    ],
-    highlights: [
-      { icon: 'layers', line1: 'Eliminates', line2: 'Bottom Sludge' },
-      { icon: 'droplets', line1: 'Lowers', line2: 'Ammonia' },
-      { icon: 'trending', line1: 'Enhances', line2: 'Pond DO' }
-    ],
-    dosage:
-      'To repair sludge: Mix 1 ltr in 100 ltr water and spray per acre | Reduce water ammonia & nitrogen: Mix 1 ltr in 10 ltr water + 20 kg sand and spread evenly in 1 acre.',
-    shortDosage: '1 Ltr in 100 Ltr water or + 20 kg sand/acre',
-    ingredients: 'Azotobacter, Rhizobium spp., soil remediation multi-strain microbes & active enzymes.',
-    shortIngredients: 'Azotobacter, Rhizobium spp., Microbes & Enzymes',
-    packageSize: '1 ltr, 2 ltr, 5 ltr',
-    chips: ['Sludge Remover', 'Ammonia Control', '1 Ltr/acre']
-  },
-  {
-    code: 'P9',
-    id: 'rego-san-t9',
-    series: 'WATER DISINFECTANT',
-    name: 'REGO SAN T9',
-    subtitle: 'Cold Water Disinfectant & Algae Eliminator (27% H₂O₂)',
-    image: assetUrl('/images/probiotics/p9.png'),
-    description:
-      'Clear, colorless, odorless cold disinfectant based on specially treated 27% food-grade hydrogen peroxide with aloe vera and plant extract gel. Delivers bactericidal, algicidal, fungicidal, sporicidal, and virucidal efficacy—breaking down into water and oxygen with zero residue.',
-    benefits: [
-      'Increases Dissolved Oxygen (DO) & reduces water acidity',
-      'Broad-spectrum bactericidal, algicidal, fungicidal & virucidal action',
-      'Breaks down completely into water & oxygen — zero residue',
-      'Miscible with water in all ratios with no pathogen resistance'
-    ],
-    highlights: [
-      { icon: 'shield', line1: 'Kills', line2: 'Pathogens' },
-      { icon: 'droplets', line1: 'Boosts', line2: 'DO Level' },
-      { icon: 'sparkles', line1: 'Zero', line2: 'Residue' }
-    ],
-    dosage: 'Take 1 ltr of REGO SAN T9 in 100 ltr of water, spray on the pond water, and run aerators for 60 minutes.',
-    shortDosage: '1 Ltr in 100 Ltr water, spray & aerate 60 min',
-    ingredients: 'Food-grade 27% Hydrogen Peroxide, Aloe Vera & Plant extract gel.',
-    shortIngredients: '27% Food-Grade H₂O₂, Aloe Vera & Plant Extract',
-    packageSize: '1 ltr, 2 ltr, 5 ltr',
-    chips: ['27% Food-Grade H₂O₂', 'Zero Residue', 'DO Booster']
-  }
+{
+  "code": "P8",
+  "id": "rego-sludge-treat",
+  "series": "SLUDGE & AMMONIA MANAGEMENT",
+  "name": "REGO SLUDGE TREAT",
+  "subtitle": "Microbial Pond-Bottom Care & Ammonia Nitrogen Management",
+  "description": "A microbial pond-care formulation for managing organic sludge and ammonia nitrogen. Beneficial microbes help break down accumulated organic matter and support pond-bottom maintenance throughout the culture cycle.",
+  "benefits": [
+    "Supports organic matter breakdown",
+    "Helps manage pond-bottom sludge",
+    "Supports ammonia nitrogen management"
+  ],
+  "highlights": [
+    {
+      "icon": "layers",
+      "line1": "Pond-Bottom",
+      "line2": "Care"
+    },
+    {
+      "icon": "droplets",
+      "line1": "Ammonia",
+      "line2": "Management"
+    },
+    {
+      "icon": "microbes",
+      "line1": "Microbial",
+      "line2": "Action"
+    }
+  ],
+  "dosage": "Follow the current product label or supplier guidance for the supplied formulation and pond conditions.",
+  "shortDosage": "As directed on the product label",
+  "ingredients": "Microbial sludge-management formulation. Refer to the current label for the full composition.",
+  "shortIngredients": "Microbial sludge-management formulation",
+  "packageSize": "Confirm available pack size with Siri",
+  "chips": [
+    "Sludge Management",
+    "Pond-Bottom Care",
+    "Ammonia Nitrogen"
+  ],
+  "image": assetUrl('/images/probiotics/rego-sludge-treat.png')
+},
+{
+  "code": "P9",
+  "id": "rego-san-t9",
+  "series": "POND HEALTH & CULTURE MANAGEMENT",
+  "name": "REGO SAN T9",
+  "subtitle": "Pond Health & Culture Care · 1 Litre",
+  "description": "A DB Bio-Organics pond-health formulation for aquaculture culture management. The supplied pack highlights pond health, pathogen management and growth support. Confirm composition and application directions from the current bottle label before use.",
+  "benefits": [
+    "Supports routine pond-health management",
+    "Label highlights pathogen management",
+    "Label highlights growth support"
+  ],
+  "highlights": [
+    {
+      "icon": "droplets",
+      "line1": "Pond",
+      "line2": "Health"
+    },
+    {
+      "icon": "shield",
+      "line1": "Culture",
+      "line2": "Care"
+    },
+    {
+      "icon": "fish",
+      "line1": "Growth",
+      "line2": "Support"
+    }
+  ],
+  "dosage": "Follow the current REGO SAN T9 label or supplier directions. Application rate is not specified on the supplied front image.",
+  "shortDosage": "Follow current bottle label directions",
+  "ingredients": "Refer to the current product label for verified composition.",
+  "shortIngredients": "See product label for composition",
+  "packageSize": "1 litre",
+  "chips": [
+    "Pond Health",
+    "Culture Management",
+    "1 Litre"
+  ],
+  "image": assetUrl('/images/probiotics/rego-san-t9.png')
+},
+{
+  "code": "P10",
+  "id": "ebi-cyst-fix",
+  "series": "POND PREPARATION & MAINTENANCE",
+  "name": "EBI CYST FIX",
+  "subtitle": "Multi-Strain Liquid Probiotic for Pond Care",
+  "description": "A multi-strain probiotic formulation for aquatic pond preparation and maintenance. The label lists Bacillus, Pseudomonas, Rhodococcus and Saccharomyces species to support microbial balance and a suitable pond environment for fish and prawns.",
+  "benefits": [
+    "Supports pond preparation and maintenance",
+    "Helps maintain microbial balance",
+    "For fish and prawn pond-care programmes"
+  ],
+  "highlights": [
+    {
+      "icon": "microbes",
+      "line1": "Multi-Strain",
+      "line2": "Probiotic"
+    },
+    {
+      "icon": "droplets",
+      "line1": "Pond",
+      "line2": "Preparation"
+    },
+    {
+      "icon": "fish",
+      "line1": "Fish & Prawn",
+      "line2": "Care"
+    }
+  ],
+  "dosage": "Follow the EBI CYST FIX label or supplier instructions for pond-specific application.",
+  "shortDosage": "As directed on the product label",
+  "ingredients": "Bacillus species, Pseudomonas spp., Rhodococcus spp. and Saccharomyces spp., as listed on the supplied label.",
+  "shortIngredients": "Bacillus, Pseudomonas, Rhodococcus & yeast",
+  "packageSize": "Confirm available pack size with Siri",
+  "chips": [
+    "Multi-Strain Probiotic",
+    "Pond Preparation",
+    "Fish & Prawns"
+  ],
+  "image": assetUrl('/images/probiotics/ebi-cyst-fix.png')
+},
+{
+  "code": "P11",
+  "id": "ebi-immuno-fix",
+  "series": "SHRIMP HEALTH & FEED SUPPORT",
+  "name": "EBI IMMUNO FIX",
+  "subtitle": "Feed Supplement for Shrimp Health Management",
+  "description": "A DB Bio-Organics feed supplement for shrimp-health management. Supplied for use in white-feces disease management programmes, with a stated dose of 5 kg. Confirm the feed quantity or pond-area basis and application schedule with the supplier before use.",
+  "benefits": [
+    "Feed supplementation for shrimp culture",
+    "For white-feces disease management programmes",
+    "Use according to current label and technical guidance"
+  ],
+  "highlights": [
+    {
+      "icon": "fish",
+      "line1": "Shrimp",
+      "line2": "Health"
+    },
+    {
+      "icon": "shield",
+      "line1": "White-Feces",
+      "line2": "Management"
+    },
+    {
+      "icon": "activity",
+      "line1": "Feed",
+      "line2": "Support"
+    }
+  ],
+  "dosage": "5 kg stated dose. Confirm the application basis (per feed quantity or pond area), frequency and method with the supplier.",
+  "shortDosage": "5 kg · confirm application basis with supplier",
+  "ingredients": "Nutrient feed supplement; refer to the current label for the complete ingredient declaration.",
+  "shortIngredients": "Nutrient feed supplement · see label",
+  "packageSize": "Confirm available pack size with Siri",
+  "chips": [
+    "Feed Supplement",
+    "White-Feces Management",
+    "5 kg Stated Dose"
+  ],
+  "image": assetUrl('/images/probiotics/ebi-immuno-fix.png')
+}
 ];

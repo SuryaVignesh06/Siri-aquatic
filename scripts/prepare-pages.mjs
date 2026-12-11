@@ -6,6 +6,11 @@ const routes = ['products', 'products/paddle-wheel', 'products/compact-aerator',
   'products/pond-care', 'aerators', 'spares', 'equipment', 'probiotics', 'solutions', 'about',
   'quality', 'knowledge', 'request-a-quote', 'contact', 'image-credits',
   'legal/privacy', 'legal/terms', 'accessibility'];
+const catalogue = await readFile('src/catalogData.ts', 'utf8');
+for (const match of catalogue.matchAll(/(?:id: '([^']+)'|"id": "([^"]+)")/g)) {
+ const route = `products/${match[1] || match[2]}`;
+ if (!routes.includes(route)) routes.push(route);
+}
 const html = await readFile('dist/index.html', 'utf8');
 for (const route of routes) {
   await mkdir(`dist/${route}`, { recursive: true });
