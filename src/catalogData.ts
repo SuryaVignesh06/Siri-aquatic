@@ -552,8 +552,8 @@ export const probioticProducts: ProbioticItem[] = [
       "line2": "Care"
     }
   ],
-  "dosage": "Follow the EBI CYST FIX label or supplier instructions for pond-specific application.",
-  "shortDosage": "As directed on the product label",
+  "dosage": "Brochure preparation: EBI CYST FIX liquid — 1 litre; jaggery — 1 kg; fresh, non-chlorinated water — 15 litres; booster powder — 50 g. Confirm preparation time, application method and pond-area rate with the supplier.",
+  "shortDosage": "1 L liquid + 1 kg jaggery + 15 L fresh, non-chlorinated water + 50 g booster powder",
   "ingredients": "Bacillus species, Pseudomonas spp., Rhodococcus spp. and Saccharomyces spp., as listed on the supplied label.",
   "shortIngredients": "Bacillus, Pseudomonas, Rhodococcus & yeast",
   "packageSize": "Confirm available pack size with Siri",
