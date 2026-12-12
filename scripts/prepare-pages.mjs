@@ -1,7 +1,7 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 
 // Pages serves directories directly, so each client route gets the same app entry.
-const routes = ['products', 'products/paddle-wheel', 'products/compact-aerator',
+const routes = ['testimonials', 'products', 'products/paddle-wheel', 'products/compact-aerator',
   'products/submersible-pump', 'products/water-pumps', 'products/pond-equipment',
   'products/pond-care', 'aerators', 'spares', 'equipment', 'probiotics', 'solutions', 'about',
   'quality', 'knowledge', 'request-a-quote', 'contact', 'image-credits',
@@ -19,3 +19,4 @@ for (const route of routes) {
 await writeFile('dist/404.html', html);
 await writeFile('dist/.nojekyll', '');
 console.log(`Prepared ${routes.length} direct-entry routes for GitHub Pages.`);
+

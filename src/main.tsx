@@ -1,3 +1,4 @@
+import { Testimonials } from './Testimonials';
 import { ProductImage } from './ProductImage';
 import { probioticDescriptionsTe } from './probioticDescriptionsTe';
 import { assetUrl } from './assets';
@@ -933,7 +934,7 @@ function App() {
             </section>
           ) : path === '/aerators' || path === '/products' ? (
             <section className="section inner" data-scroll="fade-up">
-              <Breadcrumb name={t.aeratorsPage.breadcrumb} />
+              <Breadcrumb name={t.aeratorsPage.breadcrumb} /><div className="suyog-brand-banner"><span>{lang === 'te' ? 'ఏరేషన్ పరికరాలు' : 'AERATION EQUIPMENT'}</span><strong>{lang === 'te' ? 'సుయోగ్ తైవాన్ ఏరేటర్లు' : 'Suyog Taiwan Aerators'}</strong></div>
               <span className="eyebrow">{t.aeratorsPage.eyebrow}</span>
               <h1>
                 {t.aeratorsPage.h1a}
@@ -1009,6 +1010,8 @@ function App() {
 
               {cta}
             </section>
+          ) : path === '/testimonials' ? (
+            <div className="testimonials-page"><Testimonials page /></div>
           ) : path === '/probiotics' ? (
             <ProbioticsPage />
           ) : activeProduct ? (
@@ -1197,6 +1200,7 @@ function App() {
           <FishCurrent />
         </main>
 
+        {path === '/' && <Testimonials />}
         {path === '/' && <TrustStrip />}
         <footer>
           <div className="footer-top" data-scroll="fade-up">
@@ -1217,7 +1221,7 @@ function App() {
               <span>{t.footer.explore}</span>
               <Link to="/aerators">{t.nav.aerators}</Link>
               <Link to="/spares">{t.nav.spares}</Link>
-              <Link to="/probiotics">{t.nav.probiotics}</Link>
+              <Link to="/probiotics">{t.nav.probiotics}</Link><Link to="/testimonials">{lang === 'te' ? 'రైతుల అనుభవాలు' : 'Testimonials'}</Link>
               <Link to="/about">{t.nav.story}</Link>
             </div>
             <div data-scroll="fade-up" style={{ '--scroll-delay': '100ms' } as React.CSSProperties}>
@@ -1387,3 +1391,6 @@ import './hero-brand-heading.css';
 import './clear-navigation.css';
 import './fish-current.css';
 import './catalog-cards.css';
+
+
+
