@@ -177,6 +177,7 @@ function Header({ isHero = false, menu, setMenu, setSearch, path }: HeaderProps)
           ['/aerators', t.aerators],
           ['/spares', t.spares],
           ['/probiotics', t.probiotics],
+          ['/reviews', lang === 'te' ? 'సమీక్షలు' : 'Reviews'],
           ['/about', t.story]
         ].map(([url, name]) => {
           const isActive =
@@ -1010,7 +1011,7 @@ function App() {
 
               {cta}
             </section>
-          ) : path === '/testimonials' ? (
+          ) : path === '/reviews' || path === '/testimonials' ? (
             <div className="testimonials-page"><Testimonials page /></div>
           ) : path === '/probiotics' ? (
             <ProbioticsPage />
@@ -1221,7 +1222,7 @@ function App() {
               <span>{t.footer.explore}</span>
               <Link to="/aerators">{t.nav.aerators}</Link>
               <Link to="/spares">{t.nav.spares}</Link>
-              <Link to="/probiotics">{t.nav.probiotics}</Link><Link to="/testimonials">{lang === 'te' ? 'రైతుల అనుభవాలు' : 'Testimonials'}</Link>
+              <Link to="/probiotics">{t.nav.probiotics}</Link><Link to="/reviews">{lang === 'te' ? 'సమీక్షలు' : 'Reviews'}</Link>
               <Link to="/about">{t.nav.story}</Link>
             </div>
             <div data-scroll="fade-up" style={{ '--scroll-delay': '100ms' } as React.CSSProperties}>
