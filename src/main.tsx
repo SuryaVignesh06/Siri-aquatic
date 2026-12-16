@@ -51,7 +51,7 @@ import {
 } from './i18n';
 
 function Link(props: React.ComponentProps<typeof RouterLink>) {
-  return <RouterLink {...props} viewTransition />;
+  return <RouterLink {...props} />;
 }
 
 function Button({ to, children, light = false }: { to: string; children: React.ReactNode; light?: boolean }) {
@@ -167,7 +167,10 @@ function Header({ isHero = false, menu, setMenu, setSearch, path }: HeaderProps)
   const isAeratorDetail = aeratorProducts.some((a) => path === `/products/${a.id}`);
   const isSpareDetail = spareEquipmentProducts.some((s) => path === `/products/${s.id}`);
   return (
-    <header className={isHero ? 'calm-header calm-header-home' : 'calm-header calm-header-inner'}>
+    <header
+      className={isHero ? 'calm-header calm-header-home' : 'calm-header calm-header-inner'}
+      data-surface={isHero ? 'dark' : 'light'}
+    >
       <Link to="/" className="brand" aria-label="Siri Aquatic Solutions">
         <Brand />
       </Link>
@@ -267,11 +270,11 @@ function HeroAtmosphere({ reduced }: { reduced: boolean }) {
       <div className="hero-atmosphere" aria-hidden="true">
         <video
           ref={ref}
-          src={assetUrl('/hero-water-combined.mp4')}
+          src={assetUrl('/hero-suyog-v2.mp4')}
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
         />
       </div>
       <button
@@ -344,9 +347,9 @@ function HeroSection({
   }, []);
 
   const equipment = [
-    { src: assetUrl('/images/aerator-4paddle-real.png'), name: t.carouselNames[0], to: '/products/paddle-wheel' },
-    { src: assetUrl('/images/aerator-2paddle-real.png'), name: t.carouselNames[1], to: '/products/compact-aerator' },
-    { src: assetUrl('/images/submersible-pump-real.png'), name: t.carouselNames[2], to: '/products/submersible-pump' }
+    { src: assetUrl('/images/aerator-4paddle-real.png'), name: t.carouselNames[0], to: '/products/paddle-wheel', w: 1024, h: 639 },
+    { src: assetUrl('/images/aerator-2paddle-real.png'), name: t.carouselNames[1], to: '/products/compact-aerator', w: 1024, h: 576 },
+    { src: assetUrl('/images/submersible-pump-real.png'), name: t.carouselNames[2], to: '/products/submersible-pump', w: 1001, h: 1024 }
   ];
 
   return (
@@ -391,10 +394,10 @@ function HeroSection({
                 <img
                   src={item.src}
                   alt={item.name}
-                  width="1254"
-                  height="1254"
-                  decoding="async"
-                  fetchPriority={index === 0 ? 'high' : undefined}
+                  width={item.w}
+                  height={item.h}
+                  loading="eager"
+                  decoding="sync"
                 />
                 <span>{item.name}</span>
               </Link>
@@ -539,7 +542,11 @@ function App() {
   // Scroll to top on route change (unless hash anchor)
   useEffect(() => {
     if (!location.hash) {
-      window.scrollTo({ top: 0, behavior: 'instant' });
+      const root = document.documentElement;
+      const prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      window.scrollTo(0, 0);
+      root.style.scrollBehavior = prev;
     }
     setMenu(false);
   }, [path, location.hash]);
@@ -547,7 +554,9 @@ function App() {
   // One navigation bar smoothly gains a rounded surface when the page scrolls.
   useEffect(() => {
     const header = document.querySelector('header');
-    const update = () => {
+    let rafId = 0;
+    const applyState = () => {
+      rafId = 0;
       if (!header) return;
       header.classList.toggle('is-scrolled', window.scrollY > 32);
       const bounds = header.getBoundingClientRect();
@@ -558,7 +567,10 @@ function App() {
       });
       header.setAttribute('data-surface', dark ? 'dark' : 'light');
     };
-    update();
+    const update = () => {
+      if (!rafId) rafId = requestAnimationFrame(applyState);
+    };
+    applyState();
     window.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     const onKey = (e: KeyboardEvent) => {
@@ -566,6 +578,7 @@ function App() {
     };
     window.addEventListener('keydown', onKey);
     return () => {
+      if (rafId) cancelAnimationFrame(rafId);
       window.removeEventListener('scroll', update);
       window.removeEventListener('resize', update);
       window.removeEventListener('keydown', onKey);
@@ -602,7 +615,14 @@ function App() {
       { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
     );
 
-    document.querySelectorAll('[data-scroll], [data-reveal]').forEach((el) => observer.observe(el));
+    document.querySelectorAll('[data-scroll], [data-reveal]').forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) {
+        el.classList.add('is-revealed', 'visible');
+      } else {
+        observer.observe(el);
+      }
+    });
 
     return () => {
       observer.disconnect();

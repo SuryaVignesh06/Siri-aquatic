@@ -10,4 +10,4 @@
 .reduce-motion .hero-equipment-track{animation:none!important;transform:none!important;width:100%}.reduce-motion .hero-equipment-group{width:100%}.reduce-motion .hero-equipment-group[aria-hidden=true]{display:none}.reduce-motion .hero-equipment-item:hover img{transform:none}.reduce-motion .hero-rail-control{display:none}.reduce-motion .poster-heading{animation:none!important}
 @media(prefers-reduced-motion:reduce){.hero-equipment-track{animation:none!important;transform:none!important;width:100%}.hero-equipment-group{width:100%}.hero-equipment-group[aria-hidden=true]{display:none}.hero-equipment-item:hover img{transform:none}.hero-rail-control{display:none}.poster-heading,.poster-hero-bottom>p{animation:none!important}}
 
-.poster-hero .hero-atmosphere video{opacity:.48}
+.poster-hero .hero-atmosphere{isolation:isolate;transform:translateZ(0)}.poster-hero .hero-atmosphere video{opacity:.52;width:100%;height:100%;object-fit:cover;object-position:center center;transform:scale(1.08);transform-origin:center center}
