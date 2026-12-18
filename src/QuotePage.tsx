@@ -71,6 +71,7 @@ export function QuotePage() {
   const f = formCopy[formLang];
 
   const [interest, setInterest] = useState('');
+  const [formReady, setFormReady] = useState(false);
   const params = new URLSearchParams(location.search);
   const selectedProduct = products.find((p) => p.id === params.get('product'));
   const selectedEnquiry = params.get('type') === 'distributor' ? 'Distributor enquiry'
@@ -81,6 +82,7 @@ export function QuotePage() {
   useEffect(() => {
     setInterest(preselected);
     setWaLink('');
+    setFormReady(true);
   }, [preselected]);
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -200,7 +202,7 @@ export function QuotePage() {
           </div>
         </div>
 
-        <form data-scroll="fade-left" className="quote-form" lang={formLang} onSubmit={handleSubmit}>
+        <form data-scroll="fade-left" className="quote-form" lang={formLang} method="post" onSubmit={handleSubmit}>
           <div className="quote-form-top">
             <h2>{f.formTitle}</h2>
             <div className="quote-lang-filter" role="group" aria-label={f.langLabel}>
@@ -287,7 +289,7 @@ export function QuotePage() {
             <textarea name="Requirements" rows={4} placeholder={f.reqPh} />
           </label>
 
-          <button className="button quote-wa-submit" type="submit">
+          <button className="button quote-wa-submit" type="submit" disabled={!formReady}>
             <span>{f.submit}</span>
             <MessageCircle size={18} />
           </button>
