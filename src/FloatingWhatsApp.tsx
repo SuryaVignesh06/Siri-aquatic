@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { whatsapp } from './seoContent';
 import { Facebook, Instagram, MapPin, MessageCircle, X } from 'lucide-react';
 
 const FACEBOOK_URL = 'https://www.facebook.com/share/1FdX6jA2fz/';
@@ -8,9 +9,8 @@ const MAPS_URL = 'https://maps.app.goo.gl/TS6fXFQ8JHTjkvq88?g_st=awb';
 export function FloatingWhatsApp() {
   const [tooltip, setTooltip] = useState(true);
 
-  const phoneNumber = '919866489866';
   const message = encodeURIComponent("Hello Siri Aquatic, I'm interested in your aquaculture equipment and aeration solutions. Please share details.");
-  const waUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+  const waUrl = `${whatsapp}?text=${message}`;
 
   return (
     <div className="floating-whatsapp-cluster" aria-label="Quick contact links">
@@ -30,7 +30,7 @@ export function FloatingWhatsApp() {
           </div>
           <div className="tooltip-text">
             <strong>Chat with Siri Team</strong>
-            <small>Online · Immediate reply</small>
+            <small>Product enquiries</small>
           </div>
         </div>
       )}

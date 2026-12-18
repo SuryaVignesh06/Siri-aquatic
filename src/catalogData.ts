@@ -71,7 +71,7 @@ export const spareEquipmentProducts: SpareEquipmentItem[] = [
     tag: 'AUTOMATIC FEEDING',
     name: 'Automatic Feeder',
     desc: 'Timer-controlled broadcast feeder for consistent, labour-free feeding schedules.',
-    image: assetUrl('/images/spare-feeder.png'),
+    image: assetUrl('/images/spare-feeder.webp'),
     alt: 'Stainless steel cylindrical aquaculture automatic broadcast feeder drum',
     chips: ['SS Hopper', 'Digital Timer', 'Even Spread'],
     specs: {
@@ -103,7 +103,7 @@ export const spareEquipmentProducts: SpareEquipmentItem[] = [
   {
  id: 'submersible-pump', tag: 'SUBMERSIBLE PUMP', name: 'Submersible Pump',
  desc: 'Submersible pump for pond dewatering, water exchange and transfer. Also available in our aeration range.',
- image: assetUrl('/images/submersible-pump-real.png'), alt: 'Stainless steel and cast-iron submersible pond pump',
+ image: assetUrl('/images/submersible-pump-real.webp'), alt: 'Stainless steel and cast-iron submersible pond pump',
  chips: ['Submersible', 'Water Exchange', 'Pond Dewatering'],
  specs: {category:'Submersible Dewatering & Transfer Pump',capacity:'Std. Flow 36 m³/h · Max Flow 60 m³/h',build:'SS-304 Motor Body & Cast-Iron Strainer Base',compatibility:'Pond Dewatering & Water Exchange',power:'2.2 kW · 3-Phase / 440V / 50Hz',warranty:'24 Months'}
   },
@@ -112,7 +112,7 @@ export const spareEquipmentProducts: SpareEquipmentItem[] = [
     tag: 'OFF-GRID DRIVE',
     name: 'Diesel Engine Set',
     desc: 'Diesel-engine operated aerator drive for off-grid and back-up power ponds.',
-    image: assetUrl('/images/spare-diesel.png'),
+    image: assetUrl('/images/spare-diesel.webp'),
     alt: 'Compact single-cylinder diesel engine drive set for pond aerators',
     chips: ['Off-Grid Ready', 'High Torque', 'Backup Power'],
     specs: {
@@ -132,7 +132,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'STANDARD SERIES',
     name: 'Pro-4 Paddle Wheel Aerator',
     desc: 'Four-paddle surface aerator with a weather-sealed blue drive hood for steady 24/7 dissolved oxygen balance.',
-    image: assetUrl('/images/aerator-4paddle-real.png'),
+    image: assetUrl('/images/aerator-4paddle-real.webp'),
     alt: 'Pro-4 four-paddle wheel aerator with sealed blue drive hood and three virgin HDPE floats',
     chips: ['2.0 HP 3PH', '4 Impellers', '2.4 kg O₂/hr'],
     specs: {
@@ -151,7 +151,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'COMPACT SERIES',
     name: 'Turbo-2 Compact Aerator',
     desc: 'Twin-paddle surface aerator engineered for nursery ponds, biofloc tanks, and flexible corner circulation.',
-    image: assetUrl('/images/aerator-2paddle-real.png'),
+    image: assetUrl('/images/aerator-2paddle-real.webp'),
     alt: 'Suyog Turbo-2 compact aerator with twin blue floats, stainless steel rails, and submersible intake strainer',
     chips: ['1.0 HP 1/3PH', '2 HDPE Floats', '1.6 kg O₂/hr'],
     specs: {
@@ -170,7 +170,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'HEAVY DUTY SERIES',
     name: 'Pro-6 Heavy-Duty Aerator',
     desc: 'Six perforated yellow paddle wheels driven by a central vertical gearbox for demanding high-stocking ponds.',
-    image: assetUrl('/images/aerator-6paddle-real.png'),
+    image: assetUrl('/images/aerator-6paddle-real.webp'),
     alt: 'Pro-6 six-paddle wheel aerator with central gearbox motor and four blue floats',
     chips: ['3.0 HP 3PH', '6 PP Impellers', '3.2 kg O₂/hr'],
     specs: {
@@ -189,7 +189,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'POWER SAVER SERIES',
     name: 'Max-8 Long-Arm Aerator',
     desc: 'Extended eight-paddle span across five pontoons to sustain uniform currents and lower power draw across large ponds.',
-    image: assetUrl('/images/aerator-8paddle-real.png'),
+    image: assetUrl('/images/aerator-8paddle-real.webp'),
     alt: 'Max-8 eight-paddle long-arm commercial aerator with five blue floats',
     chips: ['3.0–5.0 HP', '5 HDPE Floats', '4.1 kg O₂/hr'],
     specs: {
@@ -208,7 +208,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'SUBMERSIBLE SERIES',
     name: 'Submersible Pump',
     desc: 'Heavy-duty stainless steel and cast-iron submersible pump delivering up to 60 m³/h flow and 12 m head for pond dewatering and water exchange.',
-    image: assetUrl('/images/submersible-pump-real.png'),
+    image: assetUrl('/images/submersible-pump-real.webp'),
     alt: 'Suyog Aqua stainless steel and cast-iron 2.2 kW submersible pump',
     chips: ['2.2 kW / 440V', 'Max 60 m³/h', 'Max Head 12 m'],
     specs: {
@@ -227,7 +227,7 @@ export const aeratorProducts: AeratorItem[] = [
     series: 'DIFFUSED SERIES',
     name: 'Roots Blower Diffused Aerator',
     desc: 'Complete bottom-aeration package with heavy-duty blower, buffering air cylinder, pressure gauge, main pipe, and diffuser discs.',
-    image: assetUrl('/images/aerator-rootblower-real.png'),
+    image: assetUrl('/images/aerator-rootblower-real.webp'),
     alt: 'Roots blower diffused aeration system with motor, intake muffler, buffering pipe, and aeration discs',
     chips: ['3.0–7.5 HP', 'Fine Bubble', 'Deep Pond O₂'],
     specs: {
