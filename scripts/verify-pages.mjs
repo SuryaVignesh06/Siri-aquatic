@@ -98,6 +98,11 @@ for (const file of files) {
 const robots = await read('robots.txt');
 assert.equal(robots, `User-agent: *\nAllow: /\nSitemap: ${site}sitemap.xml\n`);
 assert((await read('404.html')).includes('name="robots" content="noindex, follow"'));
+for (const path of ['contact/', 'request-a-quote/']) {
+  const html = await readPage(path);
+  assert.match(html, /<form[^>]+class="quote-form"[^>]+method="post"/, path);
+  assert.match(html, /<button[^>]+class="button quote-wa-submit"[^>]+disabled/, path);
+}
 for (const path of ['aerators/', 'products/', 'testimonials/', 'products/pond-equipment/', 'products/pond-care/']) {
   const html = await readPage(path);
   const redirect = html.match(/http-equiv="refresh" content="0;url=([^"]+)"/)?.[1];
