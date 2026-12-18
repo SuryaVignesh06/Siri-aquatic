@@ -1,6 +1,6 @@
 import { assetUrl } from './assets';
 import React, { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { SiteLink as Link } from './SiteLink';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Gauge, Weight, Cable, ShieldCheck, Play, Pause, Waves } from 'lucide-react';
 import './glass-gallery.css';
 import { siteText, useSiteLang } from './i18n';
@@ -35,7 +35,7 @@ const showcaseProducts: ShowcaseProduct[] = [
   {
     id: 'paddle-wheel',
     name: 'Pro-4 Paddle Aerator',
-    image: assetUrl('/images/aerator-4paddle-real.png'),
+    image: assetUrl('/images/aerator-4paddle-real.webp'),
     alt: '4-paddle wheel aerator with sealed blue drive hood and three virgin HDPE floats',
     featureChip: 'SEALED DRIVE HOOD',
     featureDesc: 'Marine-grade SS-304 frame with UV-stabilized virgin HDPE floats and weather-sealed gearbox cover',
@@ -54,13 +54,13 @@ const showcaseProducts: ShowcaseProduct[] = [
     bigStat: {
       value: '2.4 kg O₂/h',
       label: 'Standard Oxygen Transfer Rate (SOTR)',
-      standard: 'Tested per ASCE standard guidelines'
+      standard: 'Request the model-specific test conditions'
     }
   },
   {
     id: 'compact-aerator',
     name: 'Turbo-2 Compact Aerator',
-    image: assetUrl('/images/aerator-2paddle-real.png'),
+    image: assetUrl('/images/aerator-2paddle-real.webp'),
     alt: 'Suyog Turbo-2 compact aerator with twin blue floats, stainless steel rails, and submersible intake strainer',
     featureChip: 'HIGH-TORQUE MOTOR',
     featureDesc: 'IP55 moisture-sealed motor winding with integrated thermal overload protection',
@@ -79,13 +79,13 @@ const showcaseProducts: ShowcaseProduct[] = [
     bigStat: {
       value: '1.6 kg O₂/h',
       label: 'Transfer Efficiency in Nursery Ponds',
-      standard: 'Verified under saline brackish water tests'
+      standard: 'Request the model-specific test conditions'
     }
   },
   {
     id: 'submersible-pump',
     name: 'Submersible Pump',
-    image: assetUrl('/images/submersible-pump-real.png'),
+    image: assetUrl('/images/submersible-pump-real.webp'),
     alt: 'Suyog Aqua stainless steel and cast-iron 2.2 kW submersible pump',
     featureChip: 'HIGH-FLOW 60 m³/h',
     featureDesc: 'Stainless steel motor body with heavy-duty cast-iron volute, top lifting handle, and slotted intake base strainer',
@@ -110,7 +110,7 @@ const showcaseProducts: ShowcaseProduct[] = [
   {
     id: 'pro-6-paddle',
     name: 'Pro-6 Heavy-Duty Aerator',
-    image: assetUrl('/images/aerator-6paddle-real.png'),
+    image: assetUrl('/images/aerator-6paddle-real.webp'),
     alt: '6-paddle wheel aerator with central vertical motor, gearbox and four blue floats',
     featureChip: 'CENTRE GEARBOX DRIVE',
     featureDesc: 'Balanced multi-float HDPE chassis with open-cooling vertical motor and reinforced spline couplings',
@@ -135,7 +135,7 @@ const showcaseProducts: ShowcaseProduct[] = [
   {
     id: 'max-8-paddle',
     name: 'Max-8 Commercial Aerator',
-    image: assetUrl('/images/aerator-8paddle-real.png'),
+    image: assetUrl('/images/aerator-8paddle-real.webp'),
     alt: '8-paddle long-span commercial aerator with five blue floats and yellow paddle wheels',
     featureChip: '5-FLOAT STABILITY',
     featureDesc: 'Extended SS-304 twin-rail frame across five virgin HDPE pontoons for uniform full-pond currents',
@@ -167,12 +167,7 @@ export function ProductShowcase() {
   const [paused, setPaused] = useState(false);
   const [interacting, setInteracting] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
-  const [reduced, setReduced] = useState(
-    () =>
-      typeof document !== 'undefined' &&
-      (document.documentElement.classList.contains('reduce-motion') ||
-        window.matchMedia('(prefers-reduced-motion: reduce)').matches)
-  );
+  const [reduced, setReduced] = useState(false);
 
   const sectionRef = useRef<HTMLElement>(null);
   const tabs = useRef<HTMLDivElement>(null);

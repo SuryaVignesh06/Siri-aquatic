@@ -10,18 +10,21 @@ interface LangContextValue {
 const LangContext = createContext<LangContextValue>({ lang: 'en', setLang: () => {} });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(() => {
-    const saved = localStorage.getItem('siri-lang');
-    return saved === 'te' ? 'te' : 'en';
-  });
+  const [lang, setLangState] = useState<Lang>('en');
+
+  useEffect(() => {
+    try {
+      if (localStorage.getItem('siri-lang') === 'te') setLangState('te');
+    } catch { /* Storage may be disabled. */ }
+  }, []);
 
   const setLang = (next: Lang) => {
     setLangState(next);
-    localStorage.setItem('siri-lang', next);
+    try { localStorage.setItem('siri-lang', next); } catch { /* Storage may be disabled. */ }
   };
 
   useEffect(() => {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'en' ? 'en-IN' : 'te';
   }, [lang]);
 
   return React.createElement(LangContext.Provider, { value: { lang, setLang } }, children);
@@ -35,7 +38,7 @@ export const siteText = {
   en: {
     nav: {
       home: 'Home',
-      aerators: 'Aerators',
+      aerators: 'Equipment',
       spares: 'Spares',
       probiotics: 'Probiotics',
       story: 'Our story',
@@ -119,16 +122,16 @@ export const siteText = {
     },
     trust: {
       eyebrow: 'THE SIRI STANDARD',
-      title: 'Built for the long run.',
-      sub: 'From the first installation to everyday pond care.',
+      title: 'From equipment selection to pond care.',
+      sub: 'Bring your pond details and the team can help identify which product information to request.',
       quality: 'Quality comes first',
       stats: [
-        { value: '15+', label: 'Years in aquaculture', sub: 'Coastal farming engineering since 2011' },
-        { value: '12,000+', label: 'Ponds aerated', sub: 'Shrimp & fish farms across India' },
-        { value: '8+', label: 'Coastal states served', sub: 'AP, TN, Gujarat, Odisha, WB & Kerala' },
-        { value: '100%', label: 'Tested before dispatch', sub: 'Submerged run & power consumption test' }
+        { value: 'Aeration', label: 'Pond layout', sub: 'Compare paddle wheel and diffused configurations.' },
+        { value: 'Pumps', label: 'Water transfer', sub: 'Prepare flow and head requirements for a quote.' },
+        { value: 'Spares', label: 'Model compatibility', sub: 'Use a nameplate and part reference when enquiring.' },
+        { value: 'Pond care', label: 'Product label', sub: 'Review composition and current application instructions.' }
       ],
-      assurances: ['Quality management', 'Tested motors & gears', 'UV-stabilized floats', 'Factory support']
+      assurances: ['Model datasheet enquiries', 'Product label enquiries', 'WhatsApp and phone contact']
     },
     aeratorsPage: {
       breadcrumb: 'Aerators',
@@ -172,7 +175,7 @@ export const siteText = {
     },
     probioticsPage: {
       breadcrumb: 'Probiotics',
-      eyebrow: 'DB BIO-ORGANICS · ANTIBIOTIC-FREE AQUACULTURE',
+      eyebrow: 'DB BIO-ORGANICS · AQUACULTURE POND CARE',
       h1a: 'Biological pond care',
       h1b: '& shrimp probiotics.',
       lead: 'Explore probiotics, microbial pond-care formulations, minerals and feed supplements for pond preparation, water and soil management, and shrimp-health support. Compare each product’s purpose and follow its current label for application.',
@@ -346,12 +349,12 @@ export const siteText = {
       sub: 'మొదటి ఇన్‌స్టాలేషన్ నుండి రోజువారీ చెరువు సంరక్షణ వరకు.',
       quality: 'నాణ్యతే ప్రథమం',
       stats: [
-        { value: '15+', label: 'సంవత్సరాల ఆక్వా అనుభవం', sub: '2011 నుండి తీరప్రాంత ఆక్వా ఇంజనీరింగ్' },
-        { value: '12,000+', label: 'చెరువులకు ఏరేషన్', sub: 'భారతదేశవ్యాప్తంగా రొయ్యలు & చేపల చెరువులు' },
-        { value: '8+', label: 'తీరప్రాంత రాష్ట్రాల్లో సేవలు', sub: 'ఆంధ్రప్రదేశ్, తమిళనాడు, గుజరాత్, ఒడిశా, కేరళ' },
-        { value: '100%', label: 'డెలివరీ ముందు పరీక్ష', sub: 'నీటిలో పూర్తి టెస్టింగ్ & విద్యుత్ సామర్థ్య తనిఖీ' }
+        { value: 'ఏరేషన్', label: 'చెరువు అమరిక', sub: 'ప్యాడిల్ వీల్ మరియు డిఫ్యూజ్డ్ పద్ధతులను పోల్చండి.' },
+        { value: 'పంపులు', label: 'నీటి బదిలీ', sub: 'నీటి ప్రవాహం మరియు అవసరమైన ఎత్తు వివరాలు పంపండి.' },
+        { value: 'స్పేర్స్', label: 'మోడల్ అనుకూలత', sub: 'పరికరం మోడల్ మరియు పార్ట్ నంబర్ వివరాలు పంపండి.' },
+        { value: 'చెరువు సంరక్షణ', label: 'ఉత్పత్తి లేబుల్', sub: 'పదార్థాలు మరియు తయారీదారు సూచనలను చూడండి.' }
       ],
-      assurances: ['నాణ్యత నిర్వహణ', 'పరీక్షించిన మోటార్లు & గేర్లు', 'UV-స్టెబిలైజ్డ్ ఫ్లోట్లు', 'ఫ్యాక్టరీ సపోర్ట్']
+      assurances: ['మోడల్ వివరాలు', 'ఉత్పత్తి లేబుల్ వివరాలు', 'వాట్సాప్ మరియు ఫోన్']
     },
     aeratorsPage: {
       breadcrumb: 'ఏరేటర్లు',

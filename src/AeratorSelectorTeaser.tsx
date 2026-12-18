@@ -1,6 +1,6 @@
 import { assetUrl } from './assets';
 import React,{useState} from 'react';
-import {Link} from 'react-router-dom';
+import { SiteLink as Link } from './SiteLink';
 import {ArrowUpRight,Check,Ruler,Layers,PlugZap,Fish} from 'lucide-react';
 import './pond-planner.css';
 const groups=[

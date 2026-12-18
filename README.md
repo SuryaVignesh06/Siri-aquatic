@@ -1,43 +1,36 @@
-# Siri Aquatic
+# Siri Aqua
 
-Responsive aquaculture catalogue website built with React 19, TypeScript and Vite.
+Aquaculture equipment, replacement equipment and pond-care catalogue for Siri Aquatic Solutions Pvt. Ltd.
 
-## Run locally
+[Live site](https://suryavignesh06.github.io/Siri-aquatic/)
+
+## Develop and verify
 
 ```sh
 npm ci
 npm run dev
-```
-
-The development server runs at http://127.0.0.1:5173/.
-
-## Production build
-
-```sh
 npm run build
 npm run preview
+npm run build:pages
+npm run verify:pages
 ```
 
-The build outputs static files to `dist/`. Configure your host to serve `index.html` for client-side routes.
+React 19, TypeScript, Vite and React Router power the bilingual catalogue. The production build writes static HTML for direct page requests and hydrates the React interface. Site routes, aliases and metadata live in `src/siteRoutes.ts`; product specifications and photos are maintained in the catalogue source and public media directory.
 
-## Features
+`npm run build` writes a root-mounted preview to `dist`. `npm run build:pages` uses the public Pages base URL and produces the deployment artifact. The Pages workflow builds and verifies pull requests, and deploys reviewed changes on `main`.
 
-- Video hero with crisp vector lettering and a rotating equipment carousel.
-- Surface-aware glass navigation with orange active states.
-- Six product cards, category filters, search and individual detail pages.
-- Glass equipment showcase with synchronized tabs and keyboard controls.
-- Interactive pond brief and local enquiry download.
-- Logo-inspired swimming fish, section arrivals and reduced-motion support.
-- Responsive layouts with self-hosted fonts and local media assets.
+## Catalogue and enquiries
 
-## Content and enquiries
+The product pages show available catalogue photographs and specifications. Ask for the current manufacturer documents, product label, commercial terms and batch information when quoting. Quote preparation opens WhatsApp with a formatted message that the visitor sends. The landing and contact pages also provide phone, distributor, international and download options.
 
-This is a catalogue preview. Equipment renders and reference photographs are illustrative. Company statistics, product specifications, certification statements, warranty terms and policy copy require company verification before a public launch. The enquiry form downloads a local brief; it does not submit enquiries to a server. A verified contact endpoint must be integrated for lead delivery.
+## Public deployment settings
 
-Source files are in `src/`; images, fonts and video are in `public/`. The website planning document is included for project reference. Build output, dependencies, local hosting metadata, environment files and verification screenshots are excluded from version control.
+| GitHub repository variable | Purpose |
+| --- | --- |
+| `SITE_URL` | Approved HTTPS canonical website root. Defaults to the GitHub Pages project URL. Coordinate any domain change with hosting and DNS ownership. |
+| `GOOGLE_SITE_VERIFICATION` | Optional public HTML verification token from the company-owned Search Console property. |
+| `GA_MEASUREMENT_ID` | Optional live GA4 measurement ID. The website loads no GA tag until an ID is configured. |
 
-## GitHub Pages
+To refresh social cards after changing the catalogue or guides, run `npm run build:pages -- --write-image-manifest`, then `python scripts/create-social-cards.py <path-to-bold-font>` with Pillow installed. Review the images, rebuild and run `npm run verify:pages`.
 
-Live URL: https://suryavignesh06.github.io/Siri-aquatic/
-
-Pushes to main run the Pages workflow automatically. Run npm run build:pages locally to build for the repository subpath. The build generates direct-entry HTML files for the catalogue and information pages.
+The [SEO implementation report](docs/seo-implementation.md) links to the baseline audit, keyword map and off-page action report.
